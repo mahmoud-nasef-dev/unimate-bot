@@ -1,0 +1,15 @@
+{
+	"name": "bot",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-01",
+	"observability": {
+		"enabled": true,
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "bot-db",
+			"database_id": "7cf7e548-3b4b-4eef-8756-a6987992577c"
+		}
+	]
+}
